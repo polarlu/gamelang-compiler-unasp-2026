@@ -1,0 +1,56 @@
+# Demo de apresentacao: movimento, combate repetido e recuperacao de vida.
+# Os toques sao simulados pela CLI; o programa nao detecta colisoes graficamente.
+
+entity player {
+    health = 100;
+    strength = 20;
+    x = 0;
+    y = 0;
+}
+
+entity enemy {
+    health = 50;
+    attack = 8;
+    x = 4;
+    y = 0;
+}
+
+entity medkit {
+    x = 2;
+    y = 0;
+}
+
+# Aproximacao: o repeat executa dois movimentos de uma unidade.
+print "=== ARENA GAMELANG ===";
+print "Posicao inicial do jogador:";
+print player.x;
+
+repeat 2 {
+    move player by (1, 0);
+}
+
+print "Posicao apos a aproximacao:";
+print player.x;
+print "Arena pronta. Os eventos serao acionados por toques simulados.";
+
+# Cada toque no inimigo executa duas rodadas de ataque e contra-ataque.
+when player touches enemy {
+    print "=== COMBATE ===";
+    repeat 2 {
+        damage enemy by player.strength + 2;
+        damage player by enemy.attack;
+        print "Vida do jogador:";
+        print player.health;
+        print "Vida do inimigo:";
+        print enemy.health;
+    }
+    print "=== FIM DO COMBATE ===";
+}
+
+# Um segundo toque demonstra outro evento e a acao de cura.
+when player touches medkit {
+    print "=== KIT MEDICO ===";
+    heal player by 15;
+    print "Vida do jogador apos a cura:";
+    print player.health;
+}
