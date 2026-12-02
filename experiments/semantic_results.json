@@ -1,0 +1,353 @@
+{
+  "summary": {
+    "errors": 26,
+    "detected": 26,
+    "escaped_or_wrong_code": 0,
+    "controls": 8,
+    "false_positives": 0
+  },
+  "cases": [
+    {
+      "case": "entidade_duplicada",
+      "kind": "error",
+      "expected": "S001",
+      "observed": "S001",
+      "position": [
+        2,
+        1
+      ],
+      "detected": true
+    },
+    {
+      "case": "propriedade_duplicada",
+      "kind": "error",
+      "expected": "S002",
+      "observed": "S002",
+      "position": [
+        1,
+        24
+      ],
+      "detected": true
+    },
+    {
+      "case": "inicial_texto",
+      "kind": "error",
+      "expected": "S003",
+      "observed": "S003",
+      "position": [
+        1,
+        21
+      ],
+      "detected": true
+    },
+    {
+      "case": "inicial_booleano",
+      "kind": "error",
+      "expected": "S003",
+      "observed": "S003",
+      "position": [
+        1,
+        21
+      ],
+      "detected": true
+    },
+    {
+      "case": "inicial_dependente",
+      "kind": "error",
+      "expected": "S004",
+      "observed": "S004",
+      "position": [
+        1,
+        29
+      ],
+      "detected": true
+    },
+    {
+      "case": "dano_entidade_ausente",
+      "kind": "error",
+      "expected": "S005",
+      "observed": "S005",
+      "position": [
+        2,
+        1
+      ],
+      "detected": true
+    },
+    {
+      "case": "evento_entidade_ausente",
+      "kind": "error",
+      "expected": "S005",
+      "observed": "S005",
+      "position": [
+        2,
+        1
+      ],
+      "detected": true
+    },
+    {
+      "case": "referencia_propriedade_ausente",
+      "kind": "error",
+      "expected": "S006",
+      "observed": "S006",
+      "position": [
+        2,
+        7
+      ],
+      "detected": true
+    },
+    {
+      "case": "dano_sem_vida",
+      "kind": "error",
+      "expected": "S006",
+      "observed": "S006",
+      "position": [
+        1,
+        28
+      ],
+      "detected": true
+    },
+    {
+      "case": "cura_sem_vida",
+      "kind": "error",
+      "expected": "S006",
+      "observed": "S006",
+      "position": [
+        1,
+        28
+      ],
+      "detected": true
+    },
+    {
+      "case": "movimento_sem_x",
+      "kind": "error",
+      "expected": "S006",
+      "observed": "S006",
+      "position": [
+        1,
+        33
+      ],
+      "detected": true
+    },
+    {
+      "case": "movimento_sem_y",
+      "kind": "error",
+      "expected": "S006",
+      "observed": "S006",
+      "position": [
+        1,
+        33
+      ],
+      "detected": true
+    },
+    {
+      "case": "dano_texto",
+      "kind": "error",
+      "expected": "S011",
+      "observed": "S011",
+      "position": [
+        2,
+        13
+      ],
+      "detected": true
+    },
+    {
+      "case": "cura_booleano",
+      "kind": "error",
+      "expected": "S011",
+      "observed": "S011",
+      "position": [
+        2,
+        11
+      ],
+      "detected": true
+    },
+    {
+      "case": "movimento_numero",
+      "kind": "error",
+      "expected": "S012",
+      "observed": "S012",
+      "position": [
+        2,
+        11
+      ],
+      "detected": true
+    },
+    {
+      "case": "movimento_booleano",
+      "kind": "error",
+      "expected": "S012",
+      "observed": "S012",
+      "position": [
+        2,
+        11
+      ],
+      "detected": true
+    },
+    {
+      "case": "posicao_x_texto",
+      "kind": "error",
+      "expected": "S020",
+      "observed": "S020",
+      "position": [
+        2,
+        11
+      ],
+      "detected": true
+    },
+    {
+      "case": "posicao_y_booleano",
+      "kind": "error",
+      "expected": "S020",
+      "observed": "S020",
+      "position": [
+        2,
+        11
+      ],
+      "detected": true
+    },
+    {
+      "case": "repeticao_real",
+      "kind": "error",
+      "expected": "S013",
+      "observed": "S013",
+      "position": [
+        2,
+        8
+      ],
+      "detected": true
+    },
+    {
+      "case": "repeticao_texto",
+      "kind": "error",
+      "expected": "S013",
+      "observed": "S013",
+      "position": [
+        2,
+        8
+      ],
+      "detected": true
+    },
+    {
+      "case": "repeticao_negativa",
+      "kind": "error",
+      "expected": "S014",
+      "observed": "S014",
+      "position": [
+        2,
+        8
+      ],
+      "detected": true
+    },
+    {
+      "case": "menos_texto",
+      "kind": "error",
+      "expected": "S021",
+      "observed": "S021",
+      "position": [
+        2,
+        7
+      ],
+      "detected": true
+    },
+    {
+      "case": "not_numero",
+      "kind": "error",
+      "expected": "S021",
+      "observed": "S021",
+      "position": [
+        2,
+        7
+      ],
+      "detected": true
+    },
+    {
+      "case": "soma_booleano_numero",
+      "kind": "error",
+      "expected": "S022",
+      "observed": "S022",
+      "position": [
+        2,
+        7
+      ],
+      "detected": true
+    },
+    {
+      "case": "comparacao_texto_numero",
+      "kind": "error",
+      "expected": "S022",
+      "observed": "S022",
+      "position": [
+        2,
+        7
+      ],
+      "detected": true
+    },
+    {
+      "case": "conjuncao_numero_booleano",
+      "kind": "error",
+      "expected": "S022",
+      "observed": "S022",
+      "position": [
+        2,
+        7
+      ],
+      "detected": true
+    },
+    {
+      "case": "dano_valido",
+      "kind": "control",
+      "expected": "ACEITO",
+      "observed": "ACEITO",
+      "false_positive": false
+    },
+    {
+      "case": "cura_valida",
+      "kind": "control",
+      "expected": "ACEITO",
+      "observed": "ACEITO",
+      "false_positive": false
+    },
+    {
+      "case": "movimento_valido",
+      "kind": "control",
+      "expected": "ACEITO",
+      "observed": "ACEITO",
+      "false_positive": false
+    },
+    {
+      "case": "repeticao_valida",
+      "kind": "control",
+      "expected": "ACEITO",
+      "observed": "ACEITO",
+      "false_positive": false
+    },
+    {
+      "case": "evento_valido",
+      "kind": "control",
+      "expected": "ACEITO",
+      "observed": "ACEITO",
+      "false_positive": false
+    },
+    {
+      "case": "precedencia_valida",
+      "kind": "control",
+      "expected": "ACEITO",
+      "observed": "ACEITO",
+      "false_positive": false
+    },
+    {
+      "case": "booleano_valido",
+      "kind": "control",
+      "expected": "ACEITO",
+      "observed": "ACEITO",
+      "false_positive": false
+    },
+    {
+      "case": "escopo_valido",
+      "kind": "control",
+      "expected": "ACEITO",
+      "observed": "ACEITO",
+      "false_positive": false
+    }
+  ]
+}
